@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" fill="none">
+  <defs>
+    <linearGradient id="background" x1="120" y1="42" x2="1090" y2="570" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#102B2D"/>
+      <stop offset="1" stop-color="#071316"/>
+    </linearGradient>
+    <linearGradient id="box" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#55D6A0"/>
+      <stop offset="1" stop-color="#159A78"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#18383A"/>
+      <stop offset="1" stop-color="#102628"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" stroke="#8CE2C2" stroke-opacity=".06"/>
+    </pattern>
+  </defs>
+  <path fill="url(#background)" d="M0 0h1200v600H0z"/>
+  <path fill="url(#grid)" d="M0 0h1200v600H0z"/>
+  <circle cx="1020" cy="90" r="220" fill="#26C08C" fill-opacity=".08"/>
+  <g stroke="#74DAB5" stroke-opacity=".45" stroke-width="8">
+    <path d="M154 148v326M422 148v326M154 248h268M154 358h268M154 468h268"/>
+    <path d="M484 188v286M694 188v286M484 280h210M484 378h210M484 468h210"/>
+  </g>
+  <g fill="url(#box)" stroke="#B0F2D4" stroke-opacity=".45" stroke-width="2">
+    <rect x="177" y="185" width="92" height="54" rx="8"/>
+    <rect x="286" y="182" width="105" height="57" rx="8"/>
+    <rect x="177" y="284" width="118" height="65" rx="8"/>
+    <rect x="309" y="292" width="82" height="57" rx="8"/>
+    <rect x="177" y="397" width="86" height="58" rx="8"/>
+    <rect x="277" y="389" width="114" height="66" rx="8"/>
+    <rect x="507" y="217" width="80" height="55" rx="8"/>
+    <rect x="601" y="217" width="69" height="55" rx="8"/>
+    <rect x="507" y="314" width="104" height="56" rx="8"/>
+    <rect x="623" y="315" width="47" height="55" rx="8"/>
+    <rect x="507" y="397" width="73" height="58" rx="8"/>
+    <rect x="592" y="397" width="78" height="58" rx="8"/>
+  </g>
+  <g fill="#D9FFF0" fill-opacity=".72">
+    <path d="M193 202h27v4h-27zm0 10h52v4h-52zm107-10h35v4h-35zm-106 82h42v4h-42zm0 10h68v4h-68zm130 1h43v4h-43z"/>
+  </g>
+  <rect x="760" y="132" width="300" height="338" rx="24" fill="url(#panel)" stroke="#8AE3C0" stroke-opacity=".25" stroke-width="2"/>
+  <text x="800" y="186" fill="#DFFFEF" font-family="Arial,sans-serif" font-size="24" font-weight="700">INVENTORY</text>
+  <text x="800" y="220" fill="#86B8A7" font-family="Arial,sans-serif" font-size="16">Live warehouse overview</text>
+  <rect x="800" y="250" width="220" height="74" rx="14" fill="#0B1C1F"/>
+  <circle cx="834" cy="287" r="17" fill="#55D6A0" fill-opacity=".18"/>
+  <path d="M826 289h16m-13-5 5-5 5 5m-10 10 5 5 5-5" stroke="#72E6B5" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+  <text x="868" y="282" fill="#8DB6A7" font-family="Arial,sans-serif" font-size="14">PRODUCTS</text>
+  <text x="868" y="307" fill="#F2FFF8" font-family="Arial,sans-serif" font-size="22" font-weight="700">1,284 items</text>
+  <rect x="800" y="342" width="220" height="94" rx="14" fill="#0B1C1F"/>
+  <path d="M820 410v-30h18v30m9 0v-48h18v48m9 0v-22h18v22m9 0v-38h18v38" stroke="#55D6A0" stroke-linecap="round" stroke-linejoin="round" stroke-width="7"/>
+  <text x="942" y="374" fill="#8DB6A7" font-family="Arial,sans-serif" font-size="13">STOCK</text>
+  <text x="942" y="401" fill="#F2FFF8" font-family="Arial,sans-serif" font-size="19" font-weight="700">+12.8%</text>
+  <path d="M0 536h1200" stroke="#60D5A8" stroke-opacity=".16"/>
+</svg>
